@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Seguridad Informática — Guía de Prácticas #01 (`UEA-L-UFPTI-015`)
 
 Proyecto académico de la asignatura **Seguridad Informática** de la carrera de **Ingeniería en Telecomunicaciones e Informática** de la **Universidad Estatal Amazónica (UEA)**.
@@ -168,3 +169,11 @@ seguridad-informatica/
 1. Grabar el video de **5 a 7 minutos** de la **Entrega 01** usando [`DIAPOSITIVAS_AVANCE_01.pdf`](entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.pdf) y [`GUION_EXPOSICION_AVANCE_01.md`](entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_EXPOSICION_AVANCE_01.md), subirlo a Teams/OneDrive con permiso para el docente y pegar el enlace en [`entregas/entrega-01-fundamentos-y-riesgos/README.md`](entregas/entrega-01-fundamentos-y-riesgos/README.md).
 2. Hacer `commit`/`push` a GitHub, verificar que el repositorio público abra en incógnito y pegar en el EVA únicamente el enlace directo a `entregas/entrega-01-fundamentos-y-riesgos/`.
 3. Continuar luego con la **Entrega 02 (`Sección 4 — Seguridad Web`)**.
+=======
+# seguridad-informatica
+Proyecto académico de Seguridad Informática: fundamentos, activos y análisis de riesgos.
+Video de presentación
+
+En el siguiente enlace se encuentra el video explicativo de la Entrega 01 del proyecto de Seguridad Informática.
+https://youtu.be/j6ubKTQi1mg?si=UZCAjOu7uHixN3BK 
+>>>>>>> 71674abb72257300615e2ff9c1b0f8929d076002
